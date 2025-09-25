@@ -1,0 +1,10 @@
+{
+    "nama": "Shampoo",
+    "harga": 2000,
+    "stok": 50,
+    "varian": [
+        "merah",
+        "biru",
+        "hijau"
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "nama": "Andi",
+    "nim": "12345",
+    "nilai": [
+        90,
+        85,
+        92
+    ],
+    "is_lulus": true
+}

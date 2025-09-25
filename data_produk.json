@@ -1,0 +1,12 @@
+[
+    {
+        "nama": "sabun",
+        "harga": 5000,
+        "stok": 3
+    },
+    {
+        "nama": "sampoo",
+        "harga": 2000,
+        "stok": 5
+    }
+]
